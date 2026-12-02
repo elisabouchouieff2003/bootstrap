@@ -49,8 +49,12 @@
                     </ul>
 
                     <!-- Button -->
-                    <button type="button" class="btn btn-outline-dark ms-lg-3">
-                        <i class="bi bi-send"></i> Contact
+                    <button type="button" class="btn btn-outline-primary" data-bs-toggle="modal"
+                        data-bs-target="#modalEngage">
+
+                        <i class="bi bi-briefcase-fill me-2"></i>
+                        Engager
+
                     </button>
                 </div>
             </div>
@@ -121,7 +125,8 @@
                                 <i class="bi bi-award ms-2"></i>
 
                             </button>
-                            <a href="#exercice5" class="btn btn-outline-dark btn-lg ms-3">Exercice 5 <i class="bi bi-arrow-down"></i></a>
+                            <a href="#exercice5" class="btn btn-outline-dark btn-lg ms-3">Exercice 5 <i
+                                    class="bi bi-arrow-down"></i></a>
                         </div>
                     </div>
 
@@ -231,10 +236,72 @@
         </div>
     </div>
 
-    
+
 
     <!-- Importer BS Script ici -->
     <script src="assets/js/bootstrap.bundle.min.js"></script>
+
+
+
+    <div class="modal fade" tabindex="-1" id="modalEngage">
+
+        <div class="modal-dialog modal-lg">
+
+            <div class="modal-content">
+
+                <div class="modal-header bg-dark text-light">
+
+                    <h5 class="modal-title">
+                        Nous allons faire de grandes choses ensemble !
+                    </h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close">
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+                    <!-- Votre formulaire ici -->
+                    <div class="container">
+                        <form action="">
+                            <di class="row gy-4">
+                                <div class="col-12 col-lg-6">
+                                    <label for="prenom" class="form-label">Prénom</label>
+                                    <input type="text" class="form-control" name="prenom" id="prenom" placeholder="Quel est votre prénom?">
+                                </div>
+                                <div class="col-12 col-lg-6">
+                                    <label for="nom" class="form-label">Nom</label>
+                                    <input type="text" class="form-control" name="nom" id="nom" placeholder="Quel est votre nom de famille?">
+                                </div>
+                            </di>
+                            <div class="row  gy-4">
+                                <div class="col-12 col-lg-6">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="text" class="form-control" name="email" id="email" placeholder="johnatan-h@orange.fr" required>
+                                </div>
+                                <div class="col-12 col-lg-6">
+                                    <label for="service" class="form-label">Vous m'engagez pour ?</label>
+                                    <select class="form-select" name="service" id="service">
+                                        <option value="developpement">Développement web</option>
+                                        <option value="creation">Création de sites web de A à Z</option>
+                                        <option value="design">Web design</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="col-12 text-end gy-4">
+                                <button type="submit" class="btn btn-outline-primary">
+                                    Envoyer le formulaire
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
 
     <!-- Engage Ninja autofocus -->
     <script>
